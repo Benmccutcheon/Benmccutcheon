@@ -1,10 +1,19 @@
-## Hi there 👋
+# Hi there, Nice to meet you! 👋
 
-Aspiring full-stack developer with a strong interest in building practical, scalable, and user-focused applications using modern web technologies. Currently developing projects that combine frontend, backend, and database fundamentals while expanding technical depth through consistent hands-on work.
+Aspiring full-stack developer building practical, user-focused web applications. I enjoy turning ideas into clean, functional projects while improving my skills in frontend, backend, and database development.
 
-Knowledge includes JavaScript, React, Python, PHP, SQL, HTML, CSS, and Tailwind CSS, supported by experience with GitHub version control, command line tools, and core database concepts. Development work is grounded in clean code, usability, and continuous improvement through real project building. 
+## About Me
 
-Focused on creating a portfolio that demonstrates technical growth, problem-solving ability, and readiness for professional development environments. Seeking opportunities to contribute to remote teams, gain industry experience, and continue progressing as a full-stack developer.
+- Building projects with JavaScript, React, Python, PHP, SQL, HTML, CSS, and Tailwind CSS.
+- Comfortable with GitHub, command line tools, and database fundamentals.
+- Focused on writing clean code and improving through real-world projects.
+- Looking to grow into a professional full-stack development role.
+
+## Current Focus
+
+- Strengthening my portfolio with practical projects.
+- Improving backend and database skills.
+- Learning through hands-on development and problem solving.
 
 <!--
 **Benmccutcheon/Benmccutcheon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
