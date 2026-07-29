@@ -1,8 +1,8 @@
-<!-- Profile Picture -->
+<!-- Profile Picture 
 <p align="center">
   <img src="#" alt="Profile Picture" width="150" />
 </p>
-
+-->
 <h1 align="center">Hi, I'm Ben McCutcheon</h1>
 <h2 align="center">Full Stack Developer | React.js | Node.js | Python | SQL | JavaScript</h2>
 
