@@ -80,7 +80,7 @@ Aspiring full-stack developer building practical, user-focused web applications.
 
 ## Connect With Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/ben-mccutcheon-6634a2166" target="_blank">
+  <a href="linkedin.com/in/ben-m-6634a2166" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-007ACC?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <!-- <a href="YOUR_EMAIL_HERE">
